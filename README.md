@@ -1,4 +1,4 @@
 # lavanya-demo
 this is my first project
 <br>
-AUTHOR : LAVANYA G
+AUTHOR : LAVANYA G(demo project)
